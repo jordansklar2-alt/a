@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Metro 10</string>
+    <string name="os_subtitle">Lumia Mobile Shell • Build 14393</string>
+    <string name="search_apps_hint">Search apps, settings, commands…</string>
+    <string name="app_drawer_title">All apps</string>
+    <string name="action_center_title">Action center</string>
+    <string name="lock_screen_unlock_hint">Swipe up or tap to unlock</string>
+    <string name="no_apps_found">No matching apps</string>
+    <string name="pin_to_start">Pin to Start</string>
+    <string name="unpin_from_start">Unpin from Start</string>
+    <string name="set_default_launcher">Set as Default Home</string>
+</resources>

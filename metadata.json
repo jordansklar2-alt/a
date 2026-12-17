@@ -1,0 +1,8 @@
+{
+  "name": "Remix Lumia 10 Launcher",
+  "description": "Experience authentic Windows 10 Mobile with customizable live tiles, smooth animations, classic fonts, and status bars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
